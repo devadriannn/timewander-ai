@@ -1,0 +1,89 @@
+[gd_scene load_steps=3 format=3 uid="uid://vv47awhuqfrj"]
+
+[ext_resource type="Texture2D" uid="uid://cb78h1w7ibp8a" path="res://Rectangle 5.png" id="1_i44u3"]
+[ext_resource type="Texture2D" uid="uid://bdq56y64o2ng1" path="res://logo.png" id="2_lhmql"]
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Rectangle5" type="Sprite2D" parent="VBoxContainer"]
+position = Vector2(576.5, 322.5)
+scale = Vector2(1.2403017, 1.5046083)
+texture = ExtResource("1_i44u3")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Logo" type="Sprite2D" parent="VBoxContainer2"]
+position = Vector2(603.00006, 317.99997)
+scale = Vector2(1.103, 1.07)
+texture = ExtResource("2_lhmql")
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Logo" type="Sprite2D" parent="VBoxContainer3"]
+position = Vector2(603.00006, 317.99997)
+scale = Vector2(1.103, 1.07)
+texture = ExtResource("2_lhmql")
+
+[node name="Settings" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1462.0
+offset_top = 8.0
+offset_right = 1462.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Settings"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Rectangle5" type="Sprite2D" parent="Settings/VBoxContainer"]
+position = Vector2(576.5, 322.5)
+scale = Vector2(1.2403017, 1.5046083)
+texture = ExtResource("1_i44u3")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Settings"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Logo" type="Sprite2D" parent="Settings/VBoxContainer2"]
+position = Vector2(603, 254)
+scale = Vector2(1.103, 1.07)
+texture = ExtResource("2_lhmql")
